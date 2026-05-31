@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* ✅ Tailwind v4: dark: variant class orqali ishlashi uchun */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Minimal reset */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}

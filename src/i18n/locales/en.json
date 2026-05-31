@@ -1,0 +1,137 @@
+{
+  "DashboardPage": {
+    "title": "Dashboard",
+    "overview": "Overview of system activity"
+  },
+
+  "stats": {
+    "stats1" :{
+      "title": "Total Feedbacks",
+      "value": 128,
+      "color" : "bg-blue-600"
+    },
+    "stats2" :{
+      "title": "New Feedbacks",
+      "value": 23,
+      "color" : "bg-yellow-500"
+    },
+    "stats3" :{
+      "title": "Resolved",
+      "value": 84,
+      "color" : "bg-green-600"
+    },
+    "stats4" :{
+      "title": "Users",
+      "value": 312,
+      "color" : "bg-purple-600"
+    }
+  },
+  "Topbar": {
+    "logout": "Logout",
+    "Are you sure?": "Are you sure?",
+    "Do you really want to logout?": "Do you really want to logout?",
+    "No": "No",
+    "Yes": "Yes",
+    "Notifications": "Notifications",
+    "Unread": "unread",
+    "MarkAllRead": "Mark all",
+    "Loading": "Loading...",
+    "NoUnreadNotifications": "No unread notifications",
+    "Close": "Close",
+    "ViewAll": "View all"
+  },
+  "Sidebar" :{
+    "Admin" : "Admin Panel",
+    "Manage": "Saad Savdo Markazi",
+    "Dashboard" : "Dashboard",
+    "Feedbacks" : "Feedbacks",
+    "Profile" : "Profile",
+    "EditProfile": "Edit Profile",
+    "ChangePassword": "Change Password",
+    "Users": "Users"
+  },
+  "LoginForm":{
+    "Invalid phone number or password" : "Invalid phone number or password",
+    "Admin Login" : "Admin Login",
+    "Sign in to your admin panel" : "Sign in to your admin panel",
+    "Phone number" : "Phone number",
+    "Password" : "Password",
+    "Login" : "Login",
+    "Signing in..." : "Signing in..."
+  },
+
+  "feedbacks": {
+    "pieTitle": "Feedback distribution",
+    "Last week": "Last week",
+    "Last month": "Last month",
+    "Last 3 months": "Last 3 months",
+    "totalResponses": "Total responses",
+
+    "users": "users",
+    "ofTotal": "of total",
+
+    "total": "TOTAL",
+    "responses": "responses",
+
+    "table": {
+      "title": "Feedbacks",
+      "user": "User",
+      "branch": "Branch",
+      "message": "Message",
+      "category": "Category",
+      "status": "Status",
+      "created": "Created",
+      "actions": "Actions",
+      "details": "Details",
+      "noFeedbacks": "No feedbacks found"
+    },
+
+    "statusFilter": {
+      "label": "Status",
+      "all": "All",
+      "pending": "Pending 🟡",
+      "resolved": "Resolved 🟢",
+      "rejected": "Rejected 🔴"
+    },
+
+    "toast": {
+      "updating": "Updating status...",
+      "updatedTo": "Status updated to {{status}}",
+      "updateFailed": "Failed to update status"
+    },
+
+    "pagination": {
+      "prev": "Prev",
+      "next": "Next",
+      "page": "Page"
+    }
+  },
+
+  "feedbackTypes": {
+    "LowQuality": "Low quality",
+    "StaffBehavior": "Staff behavior",
+    "Satisfied": "Satisfied",
+    "HighPrices": "High prices",
+    "Other": "Other"
+  },
+
+  "AdminProfile": {
+    "Title": "Admin Profile",
+    "Subtitle": "Manage your personal information",
+    "FullName": "Full name",
+    "Phone": "Phone number",
+    "Update": "Update profile"
+  },
+  "ChangePassword": {
+    "Title": "Change Password",
+    "Subtitle": "Use a strong password to keep your account secure.",
+    "Current": "Current password",
+    "CurrentPlaceholder": "Enter current password",
+    "New": "New password",
+    "NewPlaceholder": "Enter new password",
+    "Confirm": "Confirm new password",
+    "ConfirmPlaceholder": "Re-enter new password",
+    "Button": "Change Password",
+    "Tip": "Use at least 8 characters with numbers and symbols."
+  }
+}

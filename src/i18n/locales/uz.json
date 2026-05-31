@@ -1,0 +1,141 @@
+{
+  "DashboardPage": {
+    "title": "Boshqaruv paneli",
+    "overview": "Tizim faoliyati haqida umumiy ma’lumot"
+  },
+
+  "stats": {
+    "stats1": {
+      "title": "Jami fikrlar",
+      "value": 128,
+      "color": "bg-blue-600"
+    },
+    "stats2": {
+      "title": "Yangi fikrlar",
+      "value": 23,
+      "color": "bg-yellow-500"
+    },
+    "stats3": {
+      "title": "Yechilgan",
+      "value": 84,
+      "color": "bg-green-600"
+    },
+    "stats4": {
+      "title": "Foydalanuvchilar",
+      "value": 312,
+      "color": "bg-purple-600"
+    }
+  },
+
+  "Topbar": {
+    "logout": "Chiqish",
+    "Are you sure?": "Ishonchingiz komilmi?",
+    "Do you really want to logout?": "Haqiqatan ham chiqmoqchimisiz?",
+    "No": "Yo‘q",
+    "Yes": "Ha",
+    "Notifications": "Bildirishnomalar",
+    "Unread": "o‘qilmagan",
+    "MarkAllRead": "Hammasini belgilash",
+    "Loading": "Yuklanmoqda...",
+    "NoUnreadNotifications": "O‘qilmagan bildirishnomalar yo‘q",
+    "Close": "Yopish",
+    "ViewAll": "Barchasini ko‘rish"
+  },
+
+  "Sidebar": {
+    "Admin": "Admin panel",
+    "Manage": "Saad savdo markazi",
+    "Dashboard": "Dashboard",
+    "Feedbacks": "Fikrlar",
+    "Profile": "Profil",
+    "EditProfile": "Profilni tahrirlash",
+    "ChangePassword": "Parolni o‘zgartirish",
+    "Users": "Foydalanuvchilar"
+  },
+
+  "LoginForm": {
+    "Invalid phone number or password": "Telefon raqam yoki parol noto‘g‘ri",
+    "Admin Login": "Admin kirish",
+    "Sign in to your admin panel": "Admin panelga kiring",
+    "Phone number": "Telefon raqam",
+    "Password": "Parol",
+    "Login": "Kirish",
+    "Signing in...": "Kirilmoqda..."
+  },
+
+  "feedbacks": {
+    "pieTitle": "Fikrlar taqsimoti",
+    "Last week": "Oxirgi hafta",
+    "Last month": "Oxirgi oy",
+    "Last 3 months": "Oxirgi 3 oy",
+    "totalResponses": "Jami javoblar",
+
+    "users": "foydalanuvchi",
+    "ofTotal": "umumiydan",
+
+    "total": "JAMI",
+    "responses": "javoblar",
+
+    "table": {
+      "title": "Fikrlar",
+      "user": "Foydalanuvchi",
+      "branch": "Filial",
+      "message": "Xabar",
+      "category": "Kategoriya",
+      "status": "Holat",
+      "created": "Sana",
+      "actions": "Amallar",
+      "details": "Batafsil",
+      "noFeedbacks": "Fikrlar topilmadi"
+    },
+
+    "statusFilter": {
+      "label": "Holat",
+      "all": "Barchasi",
+      "pending": "Kutilmoqda 🟡",
+      "resolved": "Yechildi 🟢",
+      "rejected": "Rad etildi 🔴"
+    },
+
+    "toast": {
+      "updating": "Holat yangilanmoqda...",
+      "updatedTo": "Holat {{status}} ga o‘zgartirildi",
+      "updateFailed": "Holatni yangilab bo‘lmadi"
+    },
+
+    "pagination": {
+      "prev": "Oldingi",
+      "next": "Keyingi",
+      "page": "Sahifa"
+    }
+  },
+
+  "feedbackTypes": {
+    "LowQuality": "Past sifat",
+    "StaffBehavior": "Xodimlar muomalasi",
+    "Satisfied": "Qoniqarli",
+    "HighPrices": "Yuqori narxlar",
+    "Other": "Boshqa"
+  },
+
+   "AdminProfile": {
+    "Title": "Admin profili",
+    "Subtitle": "Shaxsiy ma'lumotlaringizni boshqaring",
+    "FullName": "To‘liq ism",
+    "Phone": "Telefon raqami",
+    "Update": "Profilni yangilash"
+  },
+
+  "ChangePassword": {
+    "Title": "Parolni o‘zgartirish",
+    "Subtitle": "Hisobingiz xavfsizligi uchun kuchli paroldan foydalaning.",
+    "Current": "Joriy parol",
+    "CurrentPlaceholder": "Joriy parolni kiriting",
+    "New": "Yangi parol",
+    "NewPlaceholder": "Yangi parolni kiriting",
+    "Confirm": "Yangi parolni tasdiqlash",
+    "ConfirmPlaceholder": "Yangi parolni qayta kiriting",
+    "Button": "Parolni o‘zgartirish",
+    "Tip": "Kamida 8 ta belgi, raqam va maxsus belgilar ishlating."
+  }
+}

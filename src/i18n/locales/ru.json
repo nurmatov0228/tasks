@@ -1,0 +1,141 @@
+{
+  "DashboardPage": {
+    "title": "Панель управления",
+    "overview": "Обзор активности системы"
+  },
+
+  "stats": {
+    "stats1": {
+      "title": "Всего отзывов",
+      "value": 128,
+      "color": "bg-blue-600"
+    },
+    "stats2": {
+      "title": "Новые отзывы",
+      "value": 23,
+      "color": "bg-yellow-500"
+    },
+    "stats3": {
+      "title": "Решённые",
+      "value": 84,
+      "color": "bg-green-600"
+    },
+    "stats4": {
+      "title": "Пользователи",
+      "value": 312,
+      "color": "bg-purple-600"
+    }
+  },
+
+  "Topbar": {
+    "logout": "Выйти",
+    "Are you sure?": "Вы уверены?",
+    "Do you really want to logout?": "Вы действительно хотите выйти?",
+    "No": "Нет",
+    "Yes": "Да",
+    "Notifications": "Уведомления",
+    "Unread": "непрочитанные",
+    "MarkAllRead": "Отметить все",
+    "Loading": "Загрузка...",
+    "NoUnreadNotifications": "Нет непрочитанных уведомлений",
+    "Close": "Закрыть",
+    "ViewAll": "Посмотреть все"
+  },
+
+  "Sidebar": {
+    "Admin": "Админ панель",
+    "Manage": "Торговый центр Saad",
+    "Dashboard": "Дашборд",
+    "Feedbacks": "Отзывы",
+    "Profile": "Профиль",
+    "EditProfile": "Редактировать профиль",
+    "ChangePassword": "Сменить пароль",
+    "Users": "Пользователи"
+  },
+
+  "LoginForm": {
+    "Invalid phone number or password": "Неверный номер телефона или пароль",
+    "Admin Login": "Вход администратора",
+    "Sign in to your admin panel": "Войдите в админ-панель",
+    "Phone number": "Номер телефона",
+    "Password": "Пароль",
+    "Login": "Войти",
+    "Signing in...": "Вход..."
+  },
+
+  "feedbacks": {
+    "pieTitle": "Распределение отзывов",
+    "Last week": "Последняя неделя",
+    "Last month": "Последний месяц",
+    "Last 3 months": "Последние 3 месяца",
+    "totalResponses": "Всего ответов",
+
+    "users": "пользователей",
+    "ofTotal": "от общего",
+
+    "total": "ВСЕГО",
+    "responses": "ответов",
+
+    "table": {
+      "title": "Отзывы",
+      "user": "Пользователь",
+      "branch": "Филиал",
+      "message": "Сообщение",
+      "category": "Категория",
+      "status": "Статус",
+      "created": "Дата",
+      "actions": "Действия",
+      "details": "Подробнее",
+      "noFeedbacks": "Отзывы не найдены"
+    },
+
+    "statusFilter": {
+      "label": "Статус",
+      "all": "Все",
+      "pending": "В ожидании 🟡",
+      "resolved": "Решено 🟢",
+      "rejected": "Отклонено 🔴"
+    },
+
+    "toast": {
+      "updating": "Обновление статуса...",
+      "updatedTo": "Статус изменён на {{status}}",
+      "updateFailed": "Не удалось обновить статус"
+    },
+
+    "pagination": {
+      "prev": "Назад",
+      "next": "Вперёд",
+      "page": "Страница"
+    }
+  },
+
+  "feedbackTypes": {
+    "LowQuality": "Низкое качество",
+    "StaffBehavior": "Поведение персонала",
+    "Satisfied": "Довольны",
+    "HighPrices": "Высокие цены",
+    "Other": "Другое"
+  },
+
+  "AdminProfile": {
+    "Title": "Профиль администратора",
+    "Subtitle": "Управление личной информацией",
+    "FullName": "Полное имя",
+    "Phone": "Номер телефона",
+    "Update": "Обновить профиль"
+  },
+
+  "ChangePassword": {
+    "Title": "Смена пароля",
+    "Subtitle": "Используйте надежный пароль для защиты аккаунта.",
+    "Current": "Текущий пароль",
+    "CurrentPlaceholder": "Введите текущий пароль",
+    "New": "Новый пароль",
+    "NewPlaceholder": "Введите новый пароль",
+    "Confirm": "Подтвердите пароль",
+    "ConfirmPlaceholder": "Повторите новый пароль",
+    "Button": "Сменить пароль",
+    "Tip": "Минимум 8 символов, включая цифры и спецсимволы."
+  }
+}
